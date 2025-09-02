@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-=======
 # Tic-Tac-Toe: Client-Server Application
 
 ## Description
@@ -72,4 +70,3 @@ This project is a client-server implementation of the classic Tic-Tac-Toe game w
 - **MySQL**: Database for storing user data and game statistics.
 
 ---
->>>>>>> master
